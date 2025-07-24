@@ -8,19 +8,31 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
-<body>
+<body class="loading">
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loading-screen">
+        <div class="loader-content">
+            <h2 class="loader-text">3 Girls and a Legend</h2>
+            <div class="loader-hearts">
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+            </div>
+
+        </div>
+    </div>
+
     <!-- Navigation -->
-    <nav class="navbar">
+    <nav class="navbar fade-in" id="navbar">
         <div class="nav-container">
             <div class="nav-logo">
-                <h2>3 Girls and a Legend</h2>
+                <h2 class="logo-text">3 Girls and a Legend</h2>
             </div>
             <div class="nav-menu" id="nav-menu">
                 <a href="#home" class="nav-link">Home</a>
                 <a href="#about" class="nav-link">About</a>
-                <a href="#blog" class="nav-link">Blog</a>
                 <a href="#gallery" class="nav-link">Gallery</a>
-                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#contact" class="nav-link">Connect</a>
             </div>
             <div class="hamburger" id="hamburger">
                 <span class="bar"></span>
@@ -32,21 +44,43 @@
 
     <!-- Hero Section -->
     <section id="home" class="hero">
-        <div class="hero-content">
-            <div class="hero-text">
-                <h1 class="hero-title">Hi! I'm Kandee</h1>
-                <p class="hero-subtitle">Super mom of 4 • 3 daughters and a son named Legend</p>
-                <p class="hero-description">Welcome to a home where I share a little of my life and a lot of what makes mommying easier for me.</p>
-                <div class="hero-buttons">
-                    <a href="#about" class="btn btn-primary">Learn More</a>
-                    <a href="#contact" class="btn btn-secondary">Connect</a>
-                </div>
-            </div>
-            <div class="hero-image">
-                   <img src="./images/6.jpg" class="image-placeholder" alt="Family Photo" />
+        <div class="hero-background">
+            <div class="floating-hearts">
+                <i class="fas fa-heart heart-1"></i>
+                <i class="fas fa-heart heart-2"></i>
+                <i class="fas fa-heart heart-3"></i>
+                <i class="fas fa-heart heart-4"></i>
+                <i class="fas fa-heart heart-5"></i>
             </div>
         </div>
-        <div class="scroll-indicator">
+        <div class="hero-content">
+            <div class="hero-text fade-in">
+                <h1 class="hero-title">
+                    <span class="title-line">Hi! I'm</span>
+                    <span class="title-name">Kandee</span>
+                </h1>
+                <p class="hero-subtitle fade-in">Super mom of 4 • 3 daughters and a son named Legend</p>
+                <p class="hero-description fade-in">Welcome to a home where I share a little of my life and a lot of what makes mommying easier for me.</p>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-primary fade-in">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary fade-in">
+                        <span>Connect</span>
+                        <i class="fas fa-heart"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image fade-in">
+                <div class="image-frame">
+                    <img src="./images/6.jpg" alt="Kandee and Family" class="hero-img">
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator fade-in">
+            <div class="scroll-text">Scroll Down</div>
             <div class="scroll-arrow"></div>
         </div>
     </section>
@@ -54,87 +88,42 @@
     <!-- About Section -->
     <section id="about" class="about">
         <div class="container">
-            <div class="section-header">
+            <div class="section-header fade-in">
                 <h2 class="section-title">About Me</h2>
                 <div class="title-underline"></div>
             </div>
             <div class="about-content">
-                <div class="about-text">
-                    <p class="about-intro">3 Girls and a Legend is a home where I share a little of my life and a lot of what makes mommying easier for me.</p>
-                    <p>You will see us making memories, using products and services that actually work as well as ways we incorporate our lives pursuing Jesus.</p>
-                    <p>Thank you for taking the time to read my page, it means the world. Please connect by leaving a comment or send me a message.</p>
+                <div class="about-text fade-in">
+                    <div class="about-intro">
+                        <p>3 Girls and a Legend is a home where I share a little of my life and a lot of what makes mommying easier for me.</p>
+                    </div>
+                    <div class="about-details">
+                        <p>You will see us making memories, using products and services that actually work as well as ways we incorporate our lives pursuing Jesus.</p>
+                        <p>Thank you for taking the time to read my page, it means the world. Please connect by leaving a comment or send me a message.</p>
+                        <p>You can find me on socials as <strong>@3girlsandalegend</strong>. I am happy to collaborate for sponsored posts, ads, or product reviews with brands and companies who align with my lifestyle and my audience.</p>
+                    </div>
                     <div class="about-stats">
-                        <div class="stat">
+                        <div class="stat fade-in">
                             <span class="stat-number">4</span>
                             <span class="stat-label">Beautiful Kids</span>
                         </div>
-                        <div class="stat">
+                        <div class="stat fade-in">
                             <span class="stat-number">3</span>
                             <span class="stat-label">Amazing Girls</span>
                         </div>
-                        <div class="stat">
+                        <div class="stat fade-in">
                             <span class="stat-number">1</span>
                             <span class="stat-label">Legend</span>
                         </div>
                     </div>
                 </div>
-                <div class="about-image">
-                    <div class="image-placeholder">
-                        <i class="fas fa-camera"></i>
-                        <p>Kandee's Photo</p>
+                <div class="about-image fade-in">
+                    <div class="image-collage">
+                        <img src="./images/1.jpg" alt="Family moment" class="collage-img img-1">
+                        <img src="./images/2.jpg" alt="Family moment" class="collage-img img-2">
+                        <img src="./images/3.jpg" alt="Family moment" class="collage-img img-3">
                     </div>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Blog Section -->
-    <section id="blog" class="blog">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Latest Posts</h2>
-                <div class="title-underline"></div>
-            </div>
-            <div class="blog-grid">
-                <article class="blog-card">
-                    <div class="blog-image">
-                        <div class="image-placeholder">
-                            <i class="fas fa-baby"></i>
-                            <p>Parenting Tips</p>
-                        </div>
-                    </div>
-                    <div class="blog-content">
-                        <h3>Making Mommying Easier</h3>
-                        <p>Discover products and services that actually work for busy moms...</p>
-                        <a href="#" class="read-more">Read More</a>
-                    </div>
-                </article>
-                <article class="blog-card">
-                    <div class="blog-image">
-                        <div class="image-placeholder">
-                            <i class="fas fa-cross"></i>
-                            <p>Faith Journey</p>
-                        </div>
-                    </div>
-                    <div class="blog-content">
-                        <h3>Pursuing Jesus as a Family</h3>
-                        <p>Ways we incorporate our faith into our daily family life...</p>
-                        <a href="#" class="read-more">Read More</a>
-                    </div>
-                </article>
-                <article class="blog-card">
-                    <div class="blog-image">
-                        <div class="image-placeholder">
-                            <i class="fas fa-heart"></i>
-                            <p>Family Memories</p>
-                        </div>
-                    </div>
-                    <div class="blog-content">
-                        <h3>Making Memories Together</h3>
-                        <p>See us creating beautiful moments and lasting memories...</p>
-                        <a href="#" class="read-more">Read More</a>
-                    </div>
-                </article>
             </div>
         </div>
     </section>
@@ -142,45 +131,64 @@
     <!-- Gallery Section -->
     <section id="gallery" class="gallery">
         <div class="container">
-            <div class="section-header">
+            <div class="section-header fade-in">
                 <h2 class="section-title">Our Moments</h2>
                 <div class="title-underline"></div>
+                <p class="section-subtitle">Capturing memories and sharing our journey</p>
+            </div>
+            <div class="gallery-filter fade-in">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="family">Family</button>
+                <button class="filter-btn" data-filter="kids">Kids</button>
+                <button class="filter-btn" data-filter="moments">Moments</button>
             </div>
             <div class="gallery-grid">
-                <div class="gallery-item">
-                    <div class="image-placeholder">
-                        <i class="fas fa-image"></i>
-                        <p>Family Fun</p>
+                <div class="gallery-item fade-in" data-category="family">
+                    <div class="gallery-image">
+                        <img src="./images/4.jpg" alt="Family Photo">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
                     </div>
                 </div>
-                <div class="gallery-item">
-                    <div class="image-placeholder">
-                        <i class="fas fa-image"></i>
-                        <p>Adventures</p>
+                <div class="gallery-item fade-in" data-category="kids">
+                    <div class="gallery-image">
+                        <img src="./images/5.jpg" alt="Kids Photo">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
                     </div>
                 </div>
-                <div class="gallery-item">
-                    <div class="image-placeholder">
-                        <i class="fas fa-image"></i>
-                        <p>Everyday Life</p>
+                <div class="gallery-item fade-in" data-category="moments">
+                    <div class="gallery-image">
+                        <img src="./images/7.jpg" alt="Special Moment">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
                     </div>
                 </div>
-                <div class="gallery-item">
-                    <div class="image-placeholder">
-                        <i class="fas fa-image"></i>
-                        <p>Special Moments</p>
+                <div class="gallery-item fade-in" data-category="family">
+                    <div class="gallery-image">
+                        <img src="./images/8.jpg" alt="Family Time">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
                     </div>
                 </div>
-                <div class="gallery-item">
-                    <div class="image-placeholder">
-                        <i class="fas fa-image"></i>
-                        <p>Celebrations</p>
+                <div class="gallery-item fade-in" data-category="kids">
+                    <div class="gallery-image">
+                        <img src="./images/9.jpg" alt="Kids Fun">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
                     </div>
                 </div>
-                <div class="gallery-item">
-                    <div class="image-placeholder">
-                        <i class="fas fa-image"></i>
-                        <p>Together Time</p>
+                <div class="gallery-item fade-in" data-category="moments">
+                    <div class="gallery-image">
+                        <img src="./images/10.jpg" alt="Beautiful Moment">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -190,51 +198,63 @@
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
-            <div class="section-header">
+            <div class="section-header fade-in">
                 <h2 class="section-title">Let's Connect</h2>
                 <div class="title-underline"></div>
+                <p class="section-subtitle">I'd love to hear from you!</p>
             </div>
             <div class="contact-content">
                 <div class="contact-info">
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <div>
+                    <div class="contact-item fade-in">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
                             <h4>Phone</h4>
                             <p>(469) 712-4121</p>
                         </div>
                     </div>
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
+                    <div class="contact-item fade-in">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
                             <h4>Email</h4>
                             <p>3girlsandalegend@gmail.com</p>
                         </div>
                     </div>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
+                    <div class="contact-item fade-in">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
                             <h4>Mailing Address</h4>
                             <p>715 S. Powell Pkwy #936<br>Anna, TX 75409</p>
                         </div>
                     </div>
                 </div>
-                <div class="collaboration">
-                    <h3>Collaboration Opportunities</h3>
-                    <p>I am happy to collaborate for sponsored posts, ads, or product reviews with brands and companies who align with my lifestyle and my audience.</p>
-                    <div class="social-links">
-                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                <div class="collaboration fade-in">
+                    <div class="collab-content">
+                        <h3>Collaboration Opportunities</h3>
+                        <p>I am happy to collaborate for sponsored posts, ads, or product reviews with brands and companies who align with my lifestyle and my audience.</p>
+                        <div class="social-links">
+                            <a href="https://www.instagram.com/3girlsandalegend/" class="social-link instagram">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="https://linktr.ee/3girlsandalegend?fbclid=PAZXh0bgNhZW0CMTEAAadSp7Kna47uHUBnkStiDA1teLuKgkoe0xcqJg1nC3sPXDfhSe7gKOlBfjOttQ_aem_Iu6W1NdMy2lB7AV9SqOuXQ" class="social-link linktree">
+                                <i class="fas fa-link"></i>
+                                <span>Linktree</span>
+                            </a>
+                        </div>
                     </div>
-                    <p class="social-handle">Find me on socials as <strong>3girlsandalegend</strong></p>
                 </div>
             </div>
         </div>
-    </section>
+    </section
 
     <!-- Footer -->
-    <footer class="footer">
+    <footer class="footer fade-in">
         <div class="container">
             <div class="footer-content">
                 <div class="footer-logo">
@@ -244,15 +264,27 @@
                 <div class="footer-links">
                     <a href="#home">Home</a>
                     <a href="#about">About</a>
-                    <a href="#blog">Blog</a>
-                    <a href="#contact">Contact</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#contact">Connect</a>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 3 Girls and a Legend. Made with ❤️ by Kandee.</p>
+                <p>&copy; 2025 3 Girls and a Legend. Made with ❤️</p>
             </div>
         </div>
     </footer>
+
+    <!-- Gallery Modal -->
+    <div class="modal" id="gallery-modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <img src="" alt="Gallery Image" id="modal-image">
+            <div class="modal-nav">
+                <button class="modal-prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="modal-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
